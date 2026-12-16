@@ -63,3 +63,14 @@ python -m unittest discover -v
 - No delete commands yet.
 - No file locking, so avoid running two commands at the same time.
 - Task IDs are unique across the whole system, not per project.
+
+## Getting the code
+```bash
+git clone https://github.com/Edward2544/project-tracker-cli.git
+cd project-tracker-cli
+```
+
+## Sample output
+
+## Author
+Edward2544
